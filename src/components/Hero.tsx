@@ -63,8 +63,9 @@ export default function Hero() {
 
       {/* Main content */}
       <div className="relative z-20 max-w-4xl mx-auto px-5 sm:px-8 text-center pt-16 pb-28 sm:pt-24 sm:pb-36 lg:pt-28 lg:pb-44">
-        <p className="inline-block mb-8 px-4 py-1.5 rounded-full bg-white/15 text-sm font-semibold tracking-wide">
-          Fast delivery across India
+        <p className="inline-flex items-center gap-2 mb-8 px-4 py-1.5 rounded-full bg-white/15 backdrop-blur-xs border border-white/25 text-sm font-semibold tracking-wide">
+          <span className="w-2 h-2 rounded-full bg-[#9EFD21] animate-pulse" />
+          Now delivering in Haldwani
         </p>
 
         <h1 className="text-[2.6rem] leading-[1.08] sm:text-6xl lg:text-7xl font-black tracking-tight">
@@ -82,13 +83,13 @@ export default function Hero() {
               fill="none"
               preserveAspectRatio="none"
             >
-              <path d="M3 10C55 3 175 2 237 9" stroke="#facc15" strokeWidth="5" strokeLinecap="round" />
+              <path d="M3 10C55 3 175 2 237 9" stroke="#FFCC02" strokeWidth="5" strokeLinecap="round" />
             </svg>
           </span>
         </h1>
 
-        <p className="mt-10 text-lg sm:text-xl text-white/90 max-w-xl mx-auto leading-relaxed">
-          Order from the best restaurants near you on the Bocardo app. Live tracking, 20–30 minute delivery.
+        <p className="mt-10 text-lg sm:text-xl text-white/95 max-w-xl mx-auto leading-relaxed">
+          Order from your favourite kitchens in Haldwani at exact menu prices. No surge charges, no processing fees.
         </p>
 
         <StoreButtons variant="light" className="mt-12 justify-center" />

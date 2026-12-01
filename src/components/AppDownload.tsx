@@ -3,9 +3,9 @@ import { Check, MapPin, Search, Star, Clock } from "lucide-react";
 import StoreButtons from "./StoreButtons";
 
 const POINTS = [
-  "Hundreds of restaurants, cafés and bakeries",
-  "Live rider tracking on the map",
-  "Secure payments with UPI, cards and wallets",
+  "Exact restaurant menu pricing with zero markups",
+  "No surge charges or hidden processing fees",
+  "Fast local delivery across Haldwani with UPI & cards",
 ];
 
 function PhoneMockup() {
@@ -15,19 +15,24 @@ function PhoneMockup() {
         <div className="absolute left-1/2 -translate-x-1/2 top-2.5 w-24 h-6 bg-slate-950 rounded-full z-10" />
 
         <div className="bg-[#00C2E8] text-white px-5 pt-12 pb-6">
-          <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-white/80">
-            <MapPin className="w-3.5 h-3.5" />
+          <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-white/85">
+            <MapPin className="w-3.5 h-3.5 text-[#9EFD21]" />
             Delivering to
           </div>
-          <div className="text-base font-black mt-0.5">Indiranagar, Bengaluru</div>
+          <div className="text-base font-black mt-0.5">Nainital Road, Haldwani</div>
           <div className="mt-5 bg-white rounded-2xl px-4 py-3 flex items-center gap-2.5 text-slate-400 text-sm">
             <Search className="w-4 h-4" />
-            Search for biryani, pizza…
+            Search biryani, momos, pizza…
           </div>
         </div>
 
         <div className="px-5 pt-6 flex-1">
-          <div className="text-sm font-black text-slate-950">What&apos;s on your mind?</div>
+          <div className="flex items-center justify-between">
+            <div className="text-sm font-black text-slate-950">Menu Price Picks</div>
+            <span className="text-[10px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded-full bg-[#9EFD21] text-slate-950">
+              ₹0 Fees
+            </span>
+          </div>
           <div className="mt-4 grid grid-cols-3 gap-3">
             {[
               ["Biryani", "/hero/indian_feast_flank.png"],
@@ -35,7 +40,7 @@ function PhoneMockup() {
               ["Burgers", "/hero/burger_flank.png"],
             ].map(([name, src]) => (
               <div key={name} className="flex flex-col items-center">
-                <span className="relative w-14 h-14 rounded-full bg-slate-50">
+                <span className="relative w-14 h-14 rounded-full bg-slate-50 ring-1 ring-slate-100">
                   <Image src={src} alt="" fill sizes="56px" className="object-contain p-1" />
                 </span>
                 <span className="mt-1.5 text-[11px] font-bold text-slate-700">{name}</span>
@@ -46,16 +51,19 @@ function PhoneMockup() {
           <div className="mt-6 rounded-2xl overflow-hidden border border-slate-100 shadow-sm">
             <div className="relative h-28 bg-slate-100">
               <Image src="/restaurants/royal-spice.jpg" alt="" fill sizes="280px" className="object-cover" />
+              <span className="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-[#FFCC02] text-slate-950 text-[10px] font-black">
+                Menu Price
+              </span>
             </div>
             <div className="p-3.5">
               <div className="flex items-center justify-between">
                 <span className="text-sm font-black text-slate-950">Royal Spice</span>
-                <span className="inline-flex items-center gap-0.5 text-[11px] font-bold text-white bg-emerald-600 rounded-md px-1.5 py-0.5">
-                  4.6 <Star className="w-2.5 h-2.5 fill-white" />
+                <span className="inline-flex items-center gap-0.5 text-[11px] font-bold text-slate-950 bg-[#9EFD21] rounded-md px-1.5 py-0.5">
+                  4.6 <Star className="w-2.5 h-2.5 fill-slate-950" />
                 </span>
               </div>
               <div className="mt-1 flex items-center gap-1 text-[11px] text-slate-500">
-                <Clock className="w-3 h-3" /> 25 mins · Biryani, Mughlai
+                <Clock className="w-3 h-3" /> 25 mins · ₹0 surge · Haldwani
               </div>
             </div>
           </div>

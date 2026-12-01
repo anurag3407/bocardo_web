@@ -1,10 +1,11 @@
 @import "tailwindcss";
 
 @theme {
-  --color-bocardo-primary: #0bdcfc;
+  --color-bocardo-primary: #00c2e8;
+  --color-bocardo-cyan: #0bdcfc;
   --color-bocardo-primary-hover: #00caeb;
   --color-bocardo-primary-active: #00b4d4;
-  --color-bocardo-dark: #0f172a;
+  --color-bocardo-dark: #071822;
   --color-bocardo-navy: #0a1120;
   --color-bocardo-lime: #9efd21;
   --color-bocardo-amber: #ffcc02;
@@ -70,6 +71,243 @@ body {
 .no-scrollbar {
   -ms-overflow-style: none;
   scrollbar-width: none;
+}
+
+/* Splash preloader & animated Bocardo logo */
+@keyframes splashPopIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.72) translateY(10px);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.04) translateY(-2px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes roadDraw {
+  0% {
+    stroke-dashoffset: 320;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes roadDashFlow {
+  0% {
+    stroke-dashoffset: 24;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes loopFillReveal {
+  0% {
+    opacity: 0;
+    transform: scale(0.86);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes splashWordmark {
+  0% {
+    opacity: 0;
+    transform: translateY(12px) scale(0.96);
+    letter-spacing: 0.04em;
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    letter-spacing: -0.03em;
+  }
+}
+
+@keyframes splashDotPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.35);
+    opacity: 0.85;
+  }
+}
+
+/* Feature card bespoke SVG animations */
+@keyframes rainDrop {
+  0% {
+    transform: translateY(-4px);
+    opacity: 0;
+  }
+  35% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(12px);
+    opacity: 0;
+  }
+}
+
+@keyframes gentleBob {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes tagSwing {
+  0%, 100% {
+    transform: rotate(-2deg);
+  }
+  50% {
+    transform: rotate(2.5deg);
+  }
+}
+
+@keyframes slashDraw {
+  0%, 15% {
+    stroke-dashoffset: 64;
+    opacity: 0.2;
+  }
+  45%, 85% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0.9;
+  }
+}
+
+@keyframes sparkleTwinkle {
+  0%, 100% {
+    transform: scale(0.75) rotate(0deg);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scale(1.15) rotate(12deg);
+    opacity: 1;
+  }
+}
+
+@keyframes checkPop {
+  0%, 20% {
+    transform: scale(0.8);
+    opacity: 0.5;
+  }
+  50%, 85% {
+    transform: scale(1.06);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.95);
+    opacity: 0.85;
+  }
+}
+
+@keyframes stickerFloat {
+  0%, 100% {
+    transform: translateY(0px) rotate(var(--sticker-rot, -3deg));
+  }
+  50% {
+    transform: translateY(-4px) rotate(calc(var(--sticker-rot, -3deg) + 1.5deg));
+  }
+}
+
+.animate-splash-pop {
+  animation: splashPopIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-road-draw {
+  stroke-dasharray: 320;
+  stroke-dashoffset: 320;
+  animation: roadDraw 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.12s forwards;
+}
+
+.animate-road-dash {
+  stroke-dasharray: 4 4;
+  animation: roadDashFlow 1.1s linear infinite;
+}
+
+.animate-loop-fill {
+  opacity: 0;
+  transform-origin: center;
+  animation: loopFillReveal 0.45s cubic-bezier(0.22, 1, 0.36, 1) 0.35s forwards;
+}
+
+.animate-splash-wordmark {
+  opacity: 0;
+  animation: splashWordmark 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.25s forwards;
+}
+
+.animate-splash-dot {
+  animation: splashDotPulse 1.4s ease-in-out infinite;
+}
+
+.animate-rain-1 {
+  animation: rainDrop 1.6s ease-in infinite;
+}
+.animate-rain-2 {
+  animation: rainDrop 1.6s ease-in 0.5s infinite;
+}
+.animate-rain-3 {
+  animation: rainDrop 1.6s ease-in 1.0s infinite;
+}
+.animate-gentle-bob {
+  animation: gentleBob 3.2s ease-in-out infinite;
+}
+.animate-tag-swing {
+  transform-origin: 50% 18%;
+  animation: tagSwing 3.4s ease-in-out infinite;
+}
+.animate-slash-draw {
+  stroke-dasharray: 64;
+  animation: slashDraw 3s ease-in-out infinite;
+}
+.animate-sparkle {
+  transform-origin: center;
+  animation: sparkleTwinkle 2.4s ease-in-out infinite;
+}
+.animate-check-pop {
+  transform-origin: center;
+  animation: checkPop 2.8s ease-in-out infinite;
+}
+.animate-sticker {
+  animation: stickerFloat 4.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-splash-pop,
+  .animate-road-draw,
+  .animate-road-dash,
+  .animate-loop-fill,
+  .animate-splash-wordmark,
+  .animate-splash-dot,
+  .animate-rain-1,
+  .animate-rain-2,
+  .animate-rain-3,
+  .animate-gentle-bob,
+  .animate-tag-swing,
+  .animate-slash-draw,
+  .animate-sparkle,
+  .animate-check-pop,
+  .animate-sticker {
+    animation: none !important;
+    opacity: 1 !important;
+    stroke-dashoffset: 0 !important;
+    transform: none !important;
+  }
 }
 
 

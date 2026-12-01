@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Bocardo - Food Delivery & Restaurants",
     short_name: "Bocardo",
     description:
-      "Order food online from the best restaurants and bakeries near you. Fast delivery in Bengaluru, Mumbai, Delhi NCR with live GPS tracking.",
+      "Order food online from top restaurants in Haldwani at exact menu prices with no surge charges and no processing fees.",
     start_url: "/",
     display: "standalone",
     background_color: "#00C2E8",

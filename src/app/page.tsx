@@ -1,20 +1,20 @@
+import SplashLoader from "@/components/SplashLoader";
 import Hero from "@/components/Hero";
-import Categories from "@/components/Categories";
+import HonestPrices from "@/components/HonestPrices";
 import Features from "@/components/Features";
 import AppDownload from "@/components/AppDownload";
-import Faq from "@/components/Faq";
 import Footer from "@/components/Footer";
 import MobileAppBar from "@/components/MobileAppBar";
 
 export default function Home() {
   return (
     <div className="min-h-screen flex flex-col bg-white">
+      <SplashLoader />
       <main className="flex-1">
         <Hero />
-        <Categories />
+        <HonestPrices />
         <Features />
         <AppDownload />
-        <Faq />
       </main>
       <Footer />
       <MobileAppBar />

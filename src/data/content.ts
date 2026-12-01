@@ -1,46 +1,77 @@
-export const CATEGORIES = [
-  { name: "Biryani", image: "/hero/indian_feast_flank.png" },
-  { name: "Pizza", image: "/categories/pizza_clean.png" },
-  { name: "Burgers", image: "/hero/burger_flank.png" },
-  { name: "Sushi", image: "/hero/sushi_flank_clean.png" },
-  { name: "Noodles", image: "/hero/ramen_bowl_flank.png" },
-  { name: "Pasta", image: "/categories/pasta_clean.png" },
-  { name: "Tacos", image: "/categories/tacos_clean.png" },
-  { name: "Salads", image: "/categories/salad.png" },
-  { name: "Desserts", image: "/categories/dessert_sq.png" },
-  { name: "Coffee", image: "/categories/coffee.png" },
-];
+export interface HonestDish {
+  id: string;
+  restaurant: string;
+  dish: string;
+  image: string;
+  otherAppPrice: number;
+  bocardoPrice: number;
+  tag: string;
+}
 
-export const CITIES = [
-  "Bengaluru",
-  "Mumbai",
-  "Delhi NCR",
-  "Hyderabad",
-  "Chennai",
-  "Pune",
-  "Kolkata",
-  "Ahmedabad",
-  "Chandigarh",
-  "Jaipur",
-  "Lucknow",
-  "Kochi",
-];
+export const DELIVERY_CITY = "Haldwani";
 
-export const FAQS = [
+export const HONEST_PRICE_DISHES: HonestDish[] = [
   {
-    q: "How do I order food on Bocardo?",
-    a: "Ordering happens in the Bocardo app. Download it free from the App Store or Google Play, set your delivery address, and pick from the best restaurants near you.",
+    id: "biryani",
+    restaurant: "ROYAL SPICE",
+    dish: "Hyderabadi Dum Biryani",
+    image: "/restaurants/royal-spice.jpg",
+    otherAppPrice: 369,
+    bocardoPrice: 280,
+    tag: "Menu Price",
   },
   {
-    q: "Can I order from this website?",
-    a: "No. This website is just here to help you get the app. Browsing, ordering, payments and live tracking all happen inside the Bocardo app on iOS and Android.",
+    id: "burger",
+    restaurant: "BURGER CRAFT",
+    dish: "Truffle Smash Burger",
+    image: "/restaurants/burger-craft.jpg",
+    otherAppPrice: 325,
+    bocardoPrice: 249,
+    tag: "Zero Surge",
   },
   {
-    q: "What is Bocardo Pass?",
-    a: "Bocardo Pass gives you unlimited ₹0 delivery fees across partner restaurants on orders over ₹199, plus priority customer support. You can join from inside the app.",
+    id: "ramen",
+    restaurant: "RAMEN HOUSE",
+    dish: "Spicy Miso Ramen",
+    image: "/restaurants/ramen-house.jpg",
+    otherAppPrice: 410,
+    bocardoPrice: 320,
+    tag: "No Extra Fees",
   },
   {
-    q: "How does Bocardo keep food hot and fresh?",
-    a: "Riders carry insulated thermal bags and orders are routed directly from the kitchen to your door, without detours for other deliveries.",
+    id: "sushi",
+    restaurant: "TOKYO SUSHI",
+    dish: "Chef's Nigiri Platter",
+    image: "/restaurants/tokyo-sushi.jpg",
+    otherAppPrice: 549,
+    bocardoPrice: 430,
+    tag: "Menu Price",
+  },
+  {
+    id: "bakery",
+    restaurant: "LE PATISSERIE",
+    dish: "Artisan Sourdough Loaf",
+    image: "/restaurants/le-patisserie.jpg",
+    otherAppPrice: 270,
+    bocardoPrice: 195,
+    tag: "Zero Markup",
+  },
+  {
+    id: "salad",
+    restaurant: "GREEN BOTANICS",
+    dish: "Avocado Harvest Bowl",
+    image: "/restaurants/green-botanics.jpg",
+    otherAppPrice: 340,
+    bocardoPrice: 260,
+    tag: "Menu Price",
+  },
+  {
+    id: "grill",
+    restaurant: "EL CAMINO",
+    dish: "Chargrilled Pepper Plate",
+    image: "/restaurants/el-camino.jpg",
+    otherAppPrice: 465,
+    bocardoPrice: 370,
+    tag: "No Processing Fee",
   },
 ];

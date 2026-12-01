@@ -1,94 +1,79 @@
 import React from "react";
-import { FAQS } from "@/data/content";
 
 export default function StructuredData() {
   const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://bocardo.in";
 
-  // 1. WebSite Schema
   const websiteSchema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
     "@id": `${baseUrl}/#website`,
-    "url": baseUrl,
-    "name": "Bocardo",
-    "alternateName": [
+    url: baseUrl,
+    name: "Bocardo",
+    alternateName: [
       "Bocardo Food Delivery",
+      "Bocardo Haldwani",
       "Bocardo India",
-      "Bocardo Food Delivery & Bakeries",
     ],
-    "description":
-      "Online food and bakery delivery platform in India with live GPS RouteEngine™ tracking.",
-    "publisher": {
+    description:
+      "Honest food delivery in Haldwani at exact menu prices with no surge charges and no processing fees.",
+    publisher: {
       "@id": `${baseUrl}/#organization`,
     },
-    "inLanguage": "en-IN",
+    inLanguage: "en-IN",
   };
 
-  // 2. Organization Schema
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
     "@id": `${baseUrl}/#organization`,
-    "name": "Bocardo Technologies India Pvt. Ltd.",
-    "alternateName": "Bocardo",
-    "url": baseUrl,
-    "logo": {
+    name: "Bocardo Technologies India Pvt. Ltd.",
+    alternateName: "Bocardo",
+    url: baseUrl,
+    logo: {
       "@type": "ImageObject",
-      "url": `${baseUrl}/logo.png`,
-      "width": 244,
-      "height": 244,
-      "caption": "Bocardo Food Delivery Logo",
+      url: `${baseUrl}/logo.png`,
+      width: 244,
+      height: 244,
+      caption: "Bocardo Food Delivery Logo",
     },
-    "image": `${baseUrl}/og-image.png`,
-    "description":
-      "Bocardo delivers fresh food, artisan baked goods, and chef-crafted meals from top local kitchens and restaurants in minutes.",
-    "foundingLocation": {
+    image: `${baseUrl}/og-image.png`,
+    description:
+      "Bocardo delivers fresh food from top kitchens in Haldwani at restaurant menu prices with zero surge charges and zero processing fees.",
+    foundingLocation: {
       "@type": "Place",
-      "name": "Bengaluru, Karnataka, India",
+      name: "Haldwani, Uttarakhand, India",
     },
-    "areaServed": [
-      { "@type": "City", "name": "Bengaluru" },
-      { "@type": "City", "name": "Mumbai" },
-      { "@type": "City", "name": "Delhi NCR" },
-      { "@type": "City", "name": "Hyderabad" },
-      { "@type": "City", "name": "Pune" },
-      { "@type": "City", "name": "Chennai" },
-      { "@type": "City", "name": "Kolkata" },
-      { "@type": "City", "name": "Ahmedabad" },
-      { "@type": "City", "name": "Jaipur" },
-      { "@type": "City", "name": "Chandigarh" },
-    ],
-    "contactPoint": [
+    areaServed: [{ "@type": "City", name: "Haldwani" }],
+    contactPoint: [
       {
         "@type": "ContactPoint",
-        "telephone": "+91-800-BOCARDO",
-        "contactType": "customer service",
-        "areaServed": "IN",
-        "availableLanguage": ["English", "Hindi"],
-        "hoursAvailable": "Mo-Su 00:00-24:00",
+        telephone: "+91-800-BOCARDO",
+        contactType: "customer service",
+        areaServed: "IN",
+        availableLanguage: ["English", "Hindi"],
+        hoursAvailable: "Mo-Su 00:00-24:00",
       },
     ],
-    "sameAs": [
+    sameAs: [
       "https://twitter.com/bocardo_in",
       "https://instagram.com/bocardo.in",
       "https://linkedin.com/company/bocardo",
     ],
   };
 
-  // 3. Delivery Service Schema
   const deliveryServiceSchema = {
     "@context": "https://schema.org",
     "@type": "DeliveryService",
     "@id": `${baseUrl}/#service`,
-    "name": "Bocardo Express Food Delivery",
-    "serviceType": "On-demand Food Delivery",
-    "provider": {
+    name: "Bocardo Food Delivery Haldwani",
+    serviceType: "On-demand Food Delivery",
+    provider: {
       "@id": `${baseUrl}/#organization`,
     },
-    "areaServed": "India",
-    "hoursAvailable": {
+    areaServed: "Haldwani, Uttarakhand, India",
+    hoursAvailable: {
       "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
+      dayOfWeek: [
         "Monday",
         "Tuesday",
         "Wednesday",
@@ -97,66 +82,23 @@ export default function StructuredData() {
         "Saturday",
         "Sunday",
       ],
-      "opens": "07:00",
-      "closes": "03:00",
-    },
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "Bocardo Food Catalog",
-      "itemListElement": [
-        {
-          "@type": "OfferCatalog",
-          "name": "Hyderabadi Dum Biryani & Kebabs",
-        },
-        {
-          "@type": "OfferCatalog",
-          "name": "Wood-fired Artisan Pizzas",
-        },
-        {
-          "@type": "OfferCatalog",
-          "name": "Gourmet Smash Burgers",
-        },
-        {
-          "@type": "OfferCatalog",
-          "name": "Fresh Sushi & Ramen Bowls",
-        },
-        {
-          "@type": "OfferCatalog",
-          "name": "Artisanal Bakeries & French Pastries",
-        },
-      ],
+      opens: "07:00",
+      closes: "23:59",
     },
   };
 
-  // 4. FAQPage Schema (Rich Snippets in Google SERP)
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": FAQS.map((faq) => ({
-      "@type": "Question",
-      "name": faq.q,
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": faq.a,
-      },
-    })),
-  };
-
-
-  // 5. SoftwareApplication Schema for Bocardo Mobile Apps
   const appSchema = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    "name": "Bocardo: Food Delivery & Restaurants",
-    "operatingSystem": "iOS, Android",
-    "applicationCategory": "FoodAndDrinkApplication",
-    "offers": {
+    name: "Bocardo: Food Delivery & Restaurants",
+    operatingSystem: "iOS, Android",
+    applicationCategory: "FoodAndDrinkApplication",
+    offers: {
       "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "INR",
-    }
+      price: "0",
+      priceCurrency: "INR",
+    },
   };
-
 
   return (
     <>
@@ -171,10 +113,6 @@ export default function StructuredData() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(deliveryServiceSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <script
         type="application/ld+json"

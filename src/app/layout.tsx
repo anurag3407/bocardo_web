@@ -28,11 +28,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: {
-    default: "Bocardo | Order Food Online & Restaurant Delivery in India",
+    default: "Bocardo | Honest Menu-Price Food Delivery in Haldwani",
     template: "%s | Bocardo Food Delivery",
   },
   description:
-    "Order food online from the best restaurants and artisan bakeries near you. Lightning-fast 20-30 min delivery across Bengaluru, Mumbai, Delhi NCR, Hyderabad & more. Real-time GPS tracking & ₹0 delivery fee on Bocardo Pass.",
+    "Order food online from the best restaurants and kitchens in Haldwani at exact restaurant menu prices. No surge charges, no processing fees, and live delivery tracking.",
   applicationName: "Bocardo",
   authors: [
     {
