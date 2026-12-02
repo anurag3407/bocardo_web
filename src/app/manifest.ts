@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Bocardo - Food Delivery & Restaurants",
     short_name: "Bocardo",
     description:
-      "Order food online from top restaurants in Haldwani at exact menu prices with no surge charges and no processing fees.",
+      "Order food online from top restaurants at exact menu prices with no surge charges and no processing fees. Currently delivering in Haldwani.",
     start_url: "/",
     display: "standalone",
     background_color: "#00C2E8",

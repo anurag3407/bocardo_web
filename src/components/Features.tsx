@@ -297,7 +297,7 @@ export default function Features() {
           <div>
             <span className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#00C2E8]/12 text-[#0086A3] text-xs font-extrabold uppercase tracking-widest">
               <span className="w-2 h-2 rounded-full bg-[#00C2E8]" />
-              Built for Haldwani
+              Honest Delivery
             </span>
             <h2 className="mt-4 text-3xl sm:text-5xl font-black tracking-tight text-[#071822] max-w-3xl leading-[1.08]">
               Why people order with Bocardo

@@ -1,6 +1,6 @@
 import React from "react";
+import Image from "next/image";
 import { MapPin, ArrowUpRight } from "lucide-react";
-import BocardoAnimatedMark from "./BocardoAnimatedMark";
 import StoreButtons from "./StoreButtons";
 import { DELIVERY_CITY } from "@/data/content";
 
@@ -16,10 +16,18 @@ export default function Footer() {
       <div className="relative z-10 max-w-6xl mx-auto px-6 sm:px-8 lg:px-12">
         {/* Spacious Top Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-14 lg:gap-12 pb-16 sm:pb-20 border-b border-[#071822]/12">
-          {/* Brand, Haldwani live badge & app download */}
+          {/* Brand, current rollout badge & app download */}
           <div className="lg:col-span-6 space-y-7">
             <div className="inline-flex items-center gap-3.5 bg-white/95 backdrop-blur-xs pl-2.5 pr-5 py-2 rounded-full shadow-sm">
-              <BocardoAnimatedMark size={42} animate={false} />
+              <span className="w-10 h-10 rounded-full overflow-hidden flex items-center justify-center shrink-0">
+                <Image
+                  src="/logo-circle.png"
+                  alt="Bocardo Logo"
+                  width={40}
+                  height={40}
+                  className="object-contain w-full h-full"
+                />
+              </span>
               <div className="flex items-center gap-1.5">
                 <span className="font-black text-2xl tracking-tight text-[#071822]">
                   bocardo
@@ -34,7 +42,7 @@ export default function Footer() {
               Zero nonsense.
             </h2>
 
-            {/* Haldwani delivery callout */}
+            {/* Current delivery rollout callout */}
             <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-2xl bg-[#9EFD21] text-[#071822] shadow-sm border border-[#071822]/10">
               <span className="relative flex h-2.5 w-2.5">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#071822] opacity-40" />
@@ -42,7 +50,7 @@ export default function Footer() {
               </span>
               <MapPin className="w-4 h-4 shrink-0" />
               <span className="text-sm font-extrabold tracking-tight">
-                Delivering in {DELIVERY_CITY}
+                Currently delivering in {DELIVERY_CITY}
               </span>
             </div>
 
@@ -149,52 +157,13 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Swish-inspired spacious watermark showcase + original Bocardo stickers */}
-        <div className="relative pt-14 sm:pt-20 pb-8 sm:pb-12 flex flex-col items-center justify-center">
-          {/* Playful die-cut stickers */}
-          <div
-            style={{ "--sticker-rot": "-4deg" } as React.CSSProperties}
-            className="hidden md:flex flex-col items-center bg-white border-[3px] border-[#071822] rounded-2xl px-4 py-2.5 shadow-[0_12px_24px_rgba(7,24,34,0.16)] absolute left-0 top-10 animate-sticker z-20"
-          >
-            <span className="px-2.5 py-0.5 rounded-full bg-[#FFCC02] border border-[#071822] text-[10px] font-black uppercase tracking-wider text-[#071822]">
-              ₹0 Surge · ₹0 Fees
-            </span>
-            <span className="mt-1 text-base font-black tracking-tight text-[#071822]">
-              MENU PRICE ONLY
-            </span>
-          </div>
-
-          <div
-            style={{ "--sticker-rot": "3.5deg" } as React.CSSProperties}
-            className="hidden md:flex items-center gap-2.5 bg-white border-[3px] border-[#071822] rounded-2xl px-4 py-2.5 shadow-[0_12px_24px_rgba(7,24,34,0.16)] absolute right-0 bottom-10 animate-sticker z-20"
-          >
-            <span className="w-8 h-8 rounded-xl bg-[#9EFD21] border border-[#071822] flex items-center justify-center shrink-0">
-              <MapPin className="w-4 h-4 text-[#071822]" strokeWidth={2.5} />
-            </span>
-            <div className="leading-tight">
-              <span className="block text-[10px] font-extrabold uppercase tracking-wider text-[#0086A3]">
-                Live Now
-              </span>
-              <span className="block text-sm font-black tracking-tight text-[#071822]">
-                {DELIVERY_CITY}&apos;s Honest App
-              </span>
-            </div>
-          </div>
-
-          {/* Giant tonal watermark wordmark */}
+        {/* Clean Swish-inspired giant tonal watermark */}
+        <div className="pt-12 sm:pt-16 pb-8 sm:pb-10 flex items-center justify-center">
           <div
             aria-hidden="true"
             className="w-full text-center font-black tracking-[-0.05em] leading-[0.85] text-[20vw] sm:text-[9.5rem] lg:text-[13rem] text-[#071822]/[0.09] select-none pointer-events-none"
           >
             bocardo
-          </div>
-
-          {/* Centered floating pill bar */}
-          <div className="mt-4 sm:-mt-6 relative z-20 inline-flex items-center justify-center gap-2 px-4 sm:px-5 py-2.5 rounded-full bg-[#071822] text-white text-[11px] sm:text-sm font-bold shadow-lg whitespace-nowrap">
-            <span className="w-2 h-2 rounded-full bg-[#9EFD21] shrink-0" />
-            <span>Delivering in {DELIVERY_CITY}</span>
-            <span className="text-white/40">·</span>
-            <span className="text-[#FFCC02]">Menu Pricing Guaranteed</span>
           </div>
         </div>
 
@@ -203,7 +172,7 @@ export default function Footer() {
           <p>© {new Date().getFullYear()} Bocardo Technologies India Pvt. Ltd. All rights reserved.</p>
           <p className="inline-flex items-center gap-1.5">
             <span className="w-2 h-2 rounded-full bg-[#FFCC02] border border-[#071822]/20" />
-            Serving {DELIVERY_CITY} with honest pricing
+            Honest food delivery · Zero hidden fees
           </p>
         </div>
       </div>

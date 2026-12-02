@@ -5,7 +5,7 @@ import StoreButtons from "./StoreButtons";
 const POINTS = [
   "Exact restaurant menu pricing with zero markups",
   "No surge charges or hidden processing fees",
-  "Fast local delivery across Haldwani with UPI & cards",
+  "Fast doorstep delivery, currently live in Haldwani, with UPI & cards",
 ];
 
 function PhoneMockup() {
@@ -63,7 +63,7 @@ function PhoneMockup() {
                 </span>
               </div>
               <div className="mt-1 flex items-center gap-1 text-[11px] text-slate-500">
-                <Clock className="w-3 h-3" /> 25 mins · ₹0 surge · Haldwani
+                <Clock className="w-3 h-3" /> 25 mins · ₹0 surge · Menu price
               </div>
             </div>
           </div>

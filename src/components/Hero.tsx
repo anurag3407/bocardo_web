@@ -65,7 +65,7 @@ export default function Hero() {
       <div className="relative z-20 max-w-4xl mx-auto px-5 sm:px-8 text-center pt-16 pb-28 sm:pt-24 sm:pb-36 lg:pt-28 lg:pb-44">
         <p className="inline-flex items-center gap-2 mb-8 px-4 py-1.5 rounded-full bg-white/15 backdrop-blur-xs border border-white/25 text-sm font-semibold tracking-wide">
           <span className="w-2 h-2 rounded-full bg-[#9EFD21] animate-pulse" />
-          Now delivering in Haldwani
+          Currently delivering in Haldwani
         </p>
 
         <h1 className="text-[2.6rem] leading-[1.08] sm:text-6xl lg:text-7xl font-black tracking-tight">
@@ -89,7 +89,7 @@ export default function Hero() {
         </h1>
 
         <p className="mt-10 text-lg sm:text-xl text-white/95 max-w-xl mx-auto leading-relaxed">
-          Order from your favourite kitchens in Haldwani at exact menu prices. No surge charges, no processing fees.
+          Order from the best restaurants near you at exact menu prices. No surge charges, no processing fees.
         </p>
 
         <StoreButtons variant="light" className="mt-12 justify-center" />

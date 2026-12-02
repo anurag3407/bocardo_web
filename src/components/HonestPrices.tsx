@@ -66,7 +66,7 @@ export default function HonestPrices() {
             <h2 className="text-3xl sm:text-5xl lg:text-[3.25rem] font-black tracking-tight text-[#071822] leading-[1.1]">
               <span className="text-[#00A9CE]">Honest Prices</span>, now in{" "}
               <span className="relative inline-block text-[#00A9CE]">
-                {DELIVERY_CITY}
+                your city
                 <span
                   aria-hidden="true"
                   className="absolute left-0 -bottom-1 w-full h-1.5 rounded-full bg-[#FFCC02]"
@@ -77,7 +77,7 @@ export default function HonestPrices() {
           </div>
 
           <p className="mt-4 text-sm sm:text-base font-medium text-slate-600">
-            Prices on Bocardo App vs Other Apps — tap any dish to reveal real menu pricing
+            Prices on Bocardo App vs Other Apps · Currently delivering in {DELIVERY_CITY}
           </p>
 
           <div className="mt-5 flex items-center justify-center gap-3">
@@ -247,7 +247,7 @@ export default function HonestPrices() {
         <div className="mt-2 flex items-center justify-center gap-2 text-xs font-semibold text-slate-400">
           <span>Swipe or scroll horizontally</span>
           <span className="w-1 h-1 rounded-full bg-[#00C2E8]" />
-          <span>{HONEST_PRICE_DISHES.length} local picks in {DELIVERY_CITY}</span>
+          <span>{HONEST_PRICE_DISHES.length} dishes compared</span>
         </div>
       </div>
     </section>

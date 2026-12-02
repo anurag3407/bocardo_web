@@ -15,7 +15,7 @@ export default function StructuredData() {
       "Bocardo India",
     ],
     description:
-      "Honest food delivery in Haldwani at exact menu prices with no surge charges and no processing fees.",
+      "Honest food delivery at exact menu prices with no surge charges and no processing fees. Currently delivering in Haldwani.",
     publisher: {
       "@id": `${baseUrl}/#organization`,
     },
@@ -38,7 +38,7 @@ export default function StructuredData() {
     },
     image: `${baseUrl}/og-image.png`,
     description:
-      "Bocardo delivers fresh food from top kitchens in Haldwani at restaurant menu prices with zero surge charges and zero processing fees.",
+      "Bocardo delivers fresh food from top kitchens at restaurant menu prices with zero surge charges and zero processing fees, currently delivering in Haldwani.",
     foundingLocation: {
       "@type": "Place",
       name: "Haldwani, Uttarakhand, India",

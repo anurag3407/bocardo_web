@@ -28,11 +28,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: {
-    default: "Bocardo | Honest Menu-Price Food Delivery in Haldwani",
+    default: "Bocardo | Honest Menu-Price Food Delivery",
     template: "%s | Bocardo Food Delivery",
   },
   description:
-    "Order food online from the best restaurants and kitchens in Haldwani at exact restaurant menu prices. No surge charges, no processing fees, and live delivery tracking.",
+    "Order food online from top restaurants near you at exact restaurant menu prices. No surge charges, no processing fees, and live delivery tracking. Currently delivering in Haldwani.",
   applicationName: "Bocardo",
   authors: [
     {
